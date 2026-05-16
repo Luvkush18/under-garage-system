@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"c:\\\\under-garage\")",
+      "Bash(npx create-next-app@latest . --typescript --eslint --tailwind --no-src-dir --app --no-turbopack --import-alias \"@/*\" --yes)",
+      "Bash(Move-Item \"c:\\\\under-garage\\\\CLAUDE.md\" \"c:\\\\CLAUDE_temp.md\" -Force)"
+    ],
+    "additionalDirectories": [
+      "c:\\under-garage",
+      "c:\\Users\\luvku"
+    ]
+  }
+}
