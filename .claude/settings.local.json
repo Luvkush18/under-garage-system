@@ -3,7 +3,24 @@
     "allow": [
       "Bash(dir \"c:\\\\under-garage\")",
       "Bash(npx create-next-app@latest . --typescript --eslint --tailwind --no-src-dir --app --no-turbopack --import-alias \"@/*\" --yes)",
-      "Bash(Move-Item \"c:\\\\under-garage\\\\CLAUDE.md\" \"c:\\\\CLAUDE_temp.md\" -Force)"
+      "Bash(Move-Item \"c:\\\\under-garage\\\\CLAUDE.md\" \"c:\\\\CLAUDE_temp.md\" -Force)",
+      "PowerShell(Copy-Item \"c:\\\\Users\\\\luvku\\\\CLAUDE_temp.md\" \"c:\\\\under-garage\\\\CLAUDE.md\" -Force)",
+      "Bash(npm install *)",
+      "Bash(npx shadcn@latest init --yes --defaults)",
+      "Bash(npx shadcn@latest add input card dialog calendar select textarea checkbox table tabs badge separator dropdown-menu label sonner scroll-area popover avatar --yes)",
+      "Bash(dir \"c:\\\\under-garage\\\\app\")",
+      "Bash(dir \"c:\\\\under-garage\\\\components\")",
+      "Bash(dir \"c:\\\\under-garage\" /B)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/login)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/home)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/tasks)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/announcements)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/meetings)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/leads)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/money)",
+      "Bash(curl -s -o /dev/null -w \"Status: %{http_code}, Redirect to: %{redirect_url}\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)"
     ],
     "additionalDirectories": [
       "c:\\under-garage",
